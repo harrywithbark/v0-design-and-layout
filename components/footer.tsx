@@ -55,11 +55,11 @@ export function Footer() {
           <motion.div variants={itemVariants} className="space-y-4">
             <div className="flex items-center gap-3">
               <Image
-                src="/images/pks-monogram.png"
+                src="/images/pks-mark.png"
                 alt="Preet K Singh Accounting, CPA logo"
                 width={44}
                 height={44}
-                className="h-11 w-11 object-contain"
+                className="h-11 w-auto object-contain"
               />
               <div className="border-l border-border pl-3">
                 <p className="text-sm font-semibold leading-tight tracking-tight">

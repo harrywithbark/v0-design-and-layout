@@ -144,19 +144,19 @@ export default function HomePage() {
             className="object-cover opacity-20"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/95 to-primary/80" />
+          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-navy-light/90" />
+          {/* Fine grid texture for depth */}
+          <div
+            className="absolute inset-0 opacity-[0.07]"
+            style={{
+              backgroundImage:
+                "linear-gradient(to right, var(--color-primary-foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--color-primary-foreground) 1px, transparent 1px)",
+              backgroundSize: "56px 56px",
+            }}
+          />
+          {/* Top hairline accent */}
+          <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/60 to-transparent" />
         </div>
-        
-        {/* Animated background elements */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1.5 }}
-          className="absolute inset-0"
-        >
-          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-gold/10 blur-3xl" />
-          <div className="absolute -left-32 bottom-0 h-64 w-64 rounded-full bg-gold/5 blur-3xl" />
-        </motion.div>
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -207,41 +207,42 @@ export default function HomePage() {
             </FadeIn>
             <FadeIn direction="right" delay={200}>
               <div className="relative hidden lg:block">
-                <motion.div
-                  animate={{
-                    scale: [1, 1.1, 1],
-                    opacity: [0.2, 0.3, 0.2],
-                  }}
-                  transition={{
-                    duration: 4,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  }}
-                  className="absolute -right-8 -top-8 h-64 w-64 rounded-full bg-gold/20 blur-3xl"
-                />
-                <div className="relative rounded-2xl border border-primary-foreground/10 bg-primary-foreground/5 p-8 backdrop-blur-sm shadow-2xl">
-                  <div className="grid grid-cols-2 gap-6">
-                    {[
-                      { value: "8+", label: "Years Experience" },
-                      { value: "100%", label: "Client Focus" },
-                      { value: "CRA", label: "CPA Designated" },
-                      { value: "24/7", label: "Secure Portal" },
-                    ].map((stat, index) => (
-                      <motion.div
-                        key={stat.label}
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.4 + index * 0.1, duration: 0.5 }}
-                        className="space-y-2 rounded-xl bg-primary-foreground/10 p-4 transition-colors hover:bg-primary-foreground/15"
-                      >
-                        <p className="text-3xl font-bold text-primary-foreground">
-                          {stat.value}
-                        </p>
-                        <p className="text-sm text-primary-foreground/70">
-                          {stat.label}
-                        </p>
-                      </motion.div>
-                    ))}
+                <div className="relative overflow-hidden rounded-2xl border border-primary-foreground/10 bg-primary-foreground/[0.04] backdrop-blur-sm shadow-2xl">
+                  {/* Gold top accent bar */}
+                  <div className="h-1 w-full bg-gradient-to-r from-gold via-gold-light to-gold" />
+                  <div className="p-8">
+                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-light">
+                      By the numbers
+                    </p>
+                    <div className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-primary-foreground/10">
+                      {[
+                        { value: "8+", label: "Years Experience" },
+                        { value: "100%", label: "Client Focus" },
+                        { value: "CRA", label: "CPA Designated" },
+                        { value: "24/7", label: "Secure Portal" },
+                      ].map((stat, index) => (
+                        <motion.div
+                          key={stat.label}
+                          initial={{ opacity: 0, y: 20 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: 0.4 + index * 0.1, duration: 0.5 }}
+                          className="space-y-1 bg-primary p-6 transition-colors hover:bg-navy-light"
+                        >
+                          <p className="font-serif text-4xl font-bold text-primary-foreground">
+                            {stat.value}
+                          </p>
+                          <p className="text-sm text-primary-foreground/60">
+                            {stat.label}
+                          </p>
+                        </motion.div>
+                      ))}
+                    </div>
+                    <div className="mt-6 flex items-center gap-3 border-t border-primary-foreground/10 pt-6">
+                      <Shield className="h-5 w-5 shrink-0 text-gold" />
+                      <p className="text-sm leading-relaxed text-primary-foreground/70">
+                        Bank-grade security and CRA-compliant filing on every engagement.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>

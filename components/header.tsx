@@ -55,11 +55,11 @@ export function Header() {
             className="relative flex h-11 w-11 items-center justify-center"
           >
             <Image
-              src="/images/pks-monogram.png"
+              src="/images/pks-mark.png"
               alt="Preet K Singh Accounting, CPA logo"
               width={44}
               height={44}
-              className="h-11 w-11 object-contain"
+              className="h-10 w-auto object-contain"
               priority
             />
           </motion.div>
