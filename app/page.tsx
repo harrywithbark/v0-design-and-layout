@@ -144,19 +144,19 @@ export default function HomePage() {
             className="object-cover opacity-20"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/95 to-primary/80" />
+          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-navy-light/90" />
+          {/* Fine grid texture for depth */}
+          <div
+            className="absolute inset-0 opacity-[0.07]"
+            style={{
+              backgroundImage:
+                "linear-gradient(to right, var(--color-primary-foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--color-primary-foreground) 1px, transparent 1px)",
+              backgroundSize: "56px 56px",
+            }}
+          />
+          {/* Top hairline accent */}
+          <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/60 to-transparent" />
         </div>
-        
-        {/* Animated background elements */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1.5 }}
-          className="absolute inset-0"
-        >
-          <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-gold/10 blur-3xl" />
-          <div className="absolute -left-32 bottom-0 h-64 w-64 rounded-full bg-gold/5 blur-3xl" />
-        </motion.div>
 
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -166,14 +166,15 @@ export default function HomePage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.6 }}
-                  className="inline-flex items-center rounded-full border border-green/40 bg-green/20 px-4 py-1.5 text-sm font-medium text-primary-foreground backdrop-blur-sm"
+                  className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-gold-light backdrop-blur-sm"
                 >
+                  <span className="h-1.5 w-1.5 rounded-full bg-gold" />
                   Trusted CPA Services
                 </motion.div>
-                <h1 className="font-serif text-4xl font-bold leading-tight text-primary-foreground sm:text-5xl lg:text-6xl text-balance">
+                <h1 className="font-serif text-5xl font-bold leading-[1.05] tracking-tight text-primary-foreground sm:text-6xl lg:text-7xl text-balance">
                   Professional Accounting, Personal Attention
                 </h1>
-                <p className="max-w-lg text-lg text-primary-foreground/80">
+                <p className="max-w-lg text-lg leading-relaxed text-primary-foreground/75">
                   Expert tax preparation, bookkeeping, and business advisory
                   services tailored to your unique needs. Experience the
                   difference of working with a CPA who truly cares.
@@ -183,7 +184,7 @@ export default function HomePage() {
                     <Button
                       asChild
                       size="lg"
-                      className="bg-green text-white font-semibold shadow-lg hover:bg-green-dark hover:shadow-xl transition-all"
+                      className="bg-gold text-primary font-semibold shadow-lg hover:bg-gold-light hover:shadow-xl transition-all"
                     >
                       <Link href="/book">
                         Book Free Consultation
@@ -206,41 +207,42 @@ export default function HomePage() {
             </FadeIn>
             <FadeIn direction="right" delay={200}>
               <div className="relative hidden lg:block">
-                <motion.div
-                  animate={{
-                    scale: [1, 1.1, 1],
-                    opacity: [0.2, 0.3, 0.2],
-                  }}
-                  transition={{
-                    duration: 4,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                  }}
-                  className="absolute -right-8 -top-8 h-64 w-64 rounded-full bg-gold/20 blur-3xl"
-                />
-                <div className="relative rounded-2xl border border-primary-foreground/10 bg-primary-foreground/5 p-8 backdrop-blur-sm shadow-2xl">
-                  <div className="grid grid-cols-2 gap-6">
-                    {[
-                      { value: "8+", label: "Years Experience" },
-                      { value: "100%", label: "Client Focus" },
-                      { value: "CRA", label: "CPA Designated" },
-                      { value: "24/7", label: "Secure Portal" },
-                    ].map((stat, index) => (
-                      <motion.div
-                        key={stat.label}
-                        initial={{ opacity: 0, y: 20 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.4 + index * 0.1, duration: 0.5 }}
-                        className="space-y-2 rounded-xl bg-primary-foreground/10 p-4 transition-colors hover:bg-primary-foreground/15"
-                      >
-                        <p className="text-3xl font-bold text-primary-foreground">
-                          {stat.value}
-                        </p>
-                        <p className="text-sm text-primary-foreground/70">
-                          {stat.label}
-                        </p>
-                      </motion.div>
-                    ))}
+                <div className="relative overflow-hidden rounded-2xl border border-primary-foreground/10 bg-primary-foreground/[0.04] backdrop-blur-sm shadow-2xl">
+                  {/* Gold top accent bar */}
+                  <div className="h-1 w-full bg-gradient-to-r from-gold via-gold-light to-gold" />
+                  <div className="p-8">
+                    <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-light">
+                      By the numbers
+                    </p>
+                    <div className="mt-6 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-primary-foreground/10">
+                      {[
+                        { value: "8+", label: "Years Experience" },
+                        { value: "100%", label: "Client Focus" },
+                        { value: "CRA", label: "CPA Designated" },
+                        { value: "24/7", label: "Secure Portal" },
+                      ].map((stat, index) => (
+                        <motion.div
+                          key={stat.label}
+                          initial={{ opacity: 0, y: 20 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{ delay: 0.4 + index * 0.1, duration: 0.5 }}
+                          className="space-y-1 bg-primary p-6 transition-colors hover:bg-navy-light"
+                        >
+                          <p className="font-serif text-4xl font-bold text-primary-foreground">
+                            {stat.value}
+                          </p>
+                          <p className="text-sm text-primary-foreground/60">
+                            {stat.label}
+                          </p>
+                        </motion.div>
+                      ))}
+                    </div>
+                    <div className="mt-6 flex items-center gap-3 border-t border-primary-foreground/10 pt-6">
+                      <Shield className="h-5 w-5 shrink-0 text-gold" />
+                      <p className="text-sm leading-relaxed text-primary-foreground/70">
+                        Bank-grade security and CRA-compliant filing on every engagement.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -254,10 +256,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Our Services
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Comprehensive Accounting Services
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 From tax preparation to business advisory, we provide the
                 expertise you need to achieve your financial goals.
               </p>
@@ -318,10 +325,15 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Why Choose Us
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Why Choose Preet K Singh Accounting?
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 We combine professional expertise with the personal touch of a
                 boutique firm.
               </p>
@@ -363,10 +375,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Testimonials
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 What Our Clients Say
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 Real feedback from individuals and businesses we have had the
                 pleasure of serving.
               </p>
@@ -416,10 +433,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <FadeIn>
             <div className="text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                FAQ
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Frequently Asked Questions
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 Get answers to common questions about our services.
               </p>
             </div>
@@ -461,17 +483,17 @@ export default function HomePage() {
               </div>
               
               <div className="relative">
-                <h2 className="font-serif text-3xl font-bold text-primary-foreground sm:text-4xl text-balance">
+                <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight text-primary-foreground sm:text-5xl text-balance">
                   Ready to Get Started?
                 </h2>
-                <p className="mx-auto mt-4 max-w-xl text-primary-foreground/80">
+                <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-primary-foreground/80">
                   Schedule a free consultation to discuss your accounting needs.
                   No obligation, just a friendly conversation about how we can
                   help.
                 </p>
                 <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                   <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                    <Button asChild size="lg" className="bg-green text-white shadow-lg hover:bg-green-dark">
+                    <Button asChild size="lg" className="bg-gold text-primary font-semibold shadow-lg hover:bg-gold-light">
                       <Link href="/book">Book Free Consultation</Link>
                     </Button>
                   </motion.div>

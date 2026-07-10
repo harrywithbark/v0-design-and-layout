@@ -52,15 +52,17 @@ export function Footer() {
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <motion.div variants={itemVariants} className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-green text-white">
-                <span className="font-serif text-lg font-bold">P</span>
-              </div>
-              <div>
-                <p className="text-sm font-semibold leading-tight">
+            <div className="flex items-center gap-3">
+              <span className="font-serif text-2xl font-bold leading-none tracking-tight text-primary">
+                PKS
+              </span>
+              <div className="border-l border-border pl-3">
+                <p className="text-sm font-semibold leading-tight tracking-tight">
                   Preet K Singh
                 </p>
-                <p className="text-xs text-muted-foreground">Accounting, CPA</p>
+                <p className="text-[0.7rem] font-medium uppercase tracking-[0.18em] text-muted-foreground">
+                  Accounting, CPA
+                </p>
               </div>
             </div>
             <p className="text-sm text-muted-foreground">
