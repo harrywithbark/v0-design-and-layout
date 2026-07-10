@@ -166,14 +166,15 @@ export default function HomePage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.6 }}
-                  className="inline-flex items-center rounded-full border border-green/40 bg-green/20 px-4 py-1.5 text-sm font-medium text-primary-foreground backdrop-blur-sm"
+                  className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-gold-light backdrop-blur-sm"
                 >
+                  <span className="h-1.5 w-1.5 rounded-full bg-gold" />
                   Trusted CPA Services
                 </motion.div>
-                <h1 className="font-serif text-4xl font-bold leading-tight text-primary-foreground sm:text-5xl lg:text-6xl text-balance">
+                <h1 className="font-serif text-5xl font-bold leading-[1.05] tracking-tight text-primary-foreground sm:text-6xl lg:text-7xl text-balance">
                   Professional Accounting, Personal Attention
                 </h1>
-                <p className="max-w-lg text-lg text-primary-foreground/80">
+                <p className="max-w-lg text-lg leading-relaxed text-primary-foreground/75">
                   Expert tax preparation, bookkeeping, and business advisory
                   services tailored to your unique needs. Experience the
                   difference of working with a CPA who truly cares.
@@ -183,7 +184,7 @@ export default function HomePage() {
                     <Button
                       asChild
                       size="lg"
-                      className="bg-green text-white font-semibold shadow-lg hover:bg-green-dark hover:shadow-xl transition-all"
+                      className="bg-gold text-primary font-semibold shadow-lg hover:bg-gold-light hover:shadow-xl transition-all"
                     >
                       <Link href="/book">
                         Book Free Consultation
@@ -254,10 +255,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Our Services
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Comprehensive Accounting Services
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 From tax preparation to business advisory, we provide the
                 expertise you need to achieve your financial goals.
               </p>
@@ -318,10 +324,15 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Why Choose Us
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Why Choose Preet K Singh Accounting?
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 We combine professional expertise with the personal touch of a
                 boutique firm.
               </p>
@@ -363,10 +374,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <FadeIn>
             <div className="mx-auto max-w-2xl text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                Testimonials
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 What Our Clients Say
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 Real feedback from individuals and businesses we have had the
                 pleasure of serving.
               </p>
@@ -416,10 +432,15 @@ export default function HomePage() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <FadeIn>
             <div className="text-center">
-              <h2 className="font-serif text-3xl font-bold sm:text-4xl text-balance">
+              <p className="mb-4 flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-green">
+                <span className="h-px w-8 bg-green/40" />
+                FAQ
+                <span className="h-px w-8 bg-green/40" />
+              </p>
+              <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight sm:text-5xl text-balance">
                 Frequently Asked Questions
               </h2>
-              <p className="mt-4 text-muted-foreground">
+              <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
                 Get answers to common questions about our services.
               </p>
             </div>
@@ -461,17 +482,17 @@ export default function HomePage() {
               </div>
               
               <div className="relative">
-                <h2 className="font-serif text-3xl font-bold text-primary-foreground sm:text-4xl text-balance">
+                <h2 className="font-serif text-4xl font-bold leading-tight tracking-tight text-primary-foreground sm:text-5xl text-balance">
                   Ready to Get Started?
                 </h2>
-                <p className="mx-auto mt-4 max-w-xl text-primary-foreground/80">
+                <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-primary-foreground/80">
                   Schedule a free consultation to discuss your accounting needs.
                   No obligation, just a friendly conversation about how we can
                   help.
                 </p>
                 <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
                   <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                    <Button asChild size="lg" className="bg-green text-white shadow-lg hover:bg-green-dark">
+                    <Button asChild size="lg" className="bg-gold text-primary font-semibold shadow-lg hover:bg-gold-light">
                       <Link href="/book">Book Free Consultation</Link>
                     </Button>
                   </motion.div>

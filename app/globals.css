@@ -11,14 +11,14 @@
   --card-foreground: oklch(0.15 0.02 250);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.15 0.02 250);
-  --primary: oklch(0.25 0.05 250);
+  --primary: oklch(0.28 0.055 255);
   --primary-foreground: oklch(0.98 0.005 250);
-  --secondary: oklch(0.95 0.01 250);
-  --secondary-foreground: oklch(0.25 0.05 250);
-  --muted: oklch(0.95 0.01 250);
-  --muted-foreground: oklch(0.45 0.02 250);
-  --accent: oklch(0.65 0.15 85);
-  --accent-foreground: oklch(0.15 0.02 250);
+  --secondary: oklch(0.96 0.008 255);
+  --secondary-foreground: oklch(0.28 0.055 255);
+  --muted: oklch(0.96 0.008 255);
+  --muted-foreground: oklch(0.48 0.02 255);
+  --accent: oklch(0.62 0.11 70);
+  --accent-foreground: oklch(0.16 0.02 255);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
   --border: oklch(0.90 0.01 250);
@@ -40,13 +40,14 @@
   --sidebar-ring: oklch(0.708 0 0);
   
   /* Custom CPA Colors */
-  --navy: oklch(0.25 0.05 250);
-  --navy-light: oklch(0.35 0.05 250);
-  --gold: oklch(0.65 0.15 85);
-  --gold-light: oklch(0.80 0.12 85);
-  --green: oklch(0.52 0.16 152);
-  --green-light: oklch(0.92 0.06 152);
-  --green-dark: oklch(0.38 0.14 152);
+  --navy: oklch(0.28 0.055 255);
+  --navy-light: oklch(0.4 0.06 255);
+  --gold: oklch(0.62 0.11 70);
+  --gold-light: oklch(0.82 0.09 75);
+  /* Brand accent (steel blue) — repurposed from legacy green tokens */
+  --green: oklch(0.5 0.09 245);
+  --green-light: oklch(0.95 0.02 245);
+  --green-dark: oklch(0.4 0.09 250);
 }
 
 .dark {

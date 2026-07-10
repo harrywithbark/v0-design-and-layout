@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
+import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -41,23 +42,32 @@ export function Header() {
       className={cn(
         "sticky top-0 z-50 w-full transition-all duration-500",
         isScrolled
-          ? "border-b border-border/50 bg-background/80 backdrop-blur-xl shadow-sm"
-          : "bg-transparent"
+          ? "border-b border-border bg-background/95 backdrop-blur-sm shadow-[0_1px_0_0_rgba(0,0,0,0.04),0_8px_24px_-12px_rgba(0,0,0,0.12)]"
+          : "border-b border-transparent bg-background/60 backdrop-blur-sm"
       )}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group">
-          <motion.div 
+        <Link href="/" className="flex items-center gap-3 group">
+          <motion.div
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="flex h-10 w-10 items-center justify-center rounded-lg bg-green text-white transition-shadow group-hover:shadow-lg"
+            className="relative flex h-11 w-11 items-center justify-center"
           >
-            <span className="font-serif text-lg font-bold">P</span>
+            <Image
+              src="/images/pks-monogram.png"
+              alt="Preet K Singh Accounting, CPA logo"
+              width={44}
+              height={44}
+              className="h-11 w-11 object-contain"
+              priority
+            />
           </motion.div>
-          <div className="hidden sm:block">
-            <p className="text-sm font-semibold leading-tight">Preet K Singh</p>
-            <p className="text-xs text-muted-foreground">Accounting, CPA</p>
+          <div className="hidden sm:block border-l border-border/70 pl-3">
+            <p className="text-sm font-semibold leading-tight tracking-tight">Preet K Singh</p>
+            <p className="text-[0.7rem] font-medium uppercase tracking-[0.18em] text-muted-foreground">
+              Accounting, CPA
+            </p>
           </div>
         </Link>
 
@@ -89,7 +99,7 @@ export function Header() {
         {/* Desktop CTA */}
         <div className="hidden md:block">
           <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-            <Button asChild className="bg-green text-white shadow-sm hover:bg-green-dark hover:shadow-md transition-all">
+            <Button asChild className="bg-primary text-primary-foreground shadow-sm hover:bg-navy-light hover:shadow-md transition-all">
               <Link href="/book">Book Consultation</Link>
             </Button>
           </motion.div>
@@ -152,7 +162,7 @@ export function Header() {
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ delay: navLinks.length * 0.05 }}
               >
-                <Button asChild className="mt-2 w-full bg-green text-white hover:bg-green-dark">
+                <Button asChild className="mt-2 w-full bg-primary text-primary-foreground hover:bg-navy-light">
                   <Link href="/book" onClick={() => setIsOpen(false)}>
                     Book Consultation
                   </Link>
