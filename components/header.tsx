@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -50,18 +49,13 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="relative flex h-11 w-11 items-center justify-center"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.97 }}
+            className="flex items-baseline gap-0.5"
           >
-            <Image
-              src="/images/pks-mark.png"
-              alt="Preet K Singh Accounting, CPA logo"
-              width={44}
-              height={44}
-              className="h-10 w-auto object-contain"
-              priority
-            />
+            <span className="font-serif text-2xl font-bold leading-none tracking-tight text-primary">
+              PKS
+            </span>
           </motion.div>
           <div className="hidden sm:block border-l border-border/70 pl-3">
             <p className="text-sm font-semibold leading-tight tracking-tight">Preet K Singh</p>

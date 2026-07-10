@@ -1,7 +1,6 @@
 "use client"
 
 import Link from "next/link"
-import Image from "next/image"
 import { Mail, Phone, MapPin } from "lucide-react"
 import { motion } from "framer-motion"
 
@@ -54,13 +53,9 @@ export function Footer() {
           {/* Brand */}
           <motion.div variants={itemVariants} className="space-y-4">
             <div className="flex items-center gap-3">
-              <Image
-                src="/images/pks-mark.png"
-                alt="Preet K Singh Accounting, CPA logo"
-                width={44}
-                height={44}
-                className="h-11 w-auto object-contain"
-              />
+              <span className="font-serif text-2xl font-bold leading-none tracking-tight text-primary">
+                PKS
+              </span>
               <div className="border-l border-border pl-3">
                 <p className="text-sm font-semibold leading-tight tracking-tight">
                   Preet K Singh
