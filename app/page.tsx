@@ -218,7 +218,7 @@ export default function HomePage() {
                       {[
                         { value: "8+", label: "Years Experience" },
                         { value: "100%", label: "Client Focus" },
-                        { value: "CRA", label: "CPA Designated" },
+                        { value: "CPA", label: "CPA Designated" },
                         { value: "24/7", label: "Secure Portal" },
                       ].map((stat, index) => (
                         <motion.div
@@ -240,7 +240,7 @@ export default function HomePage() {
                     <div className="mt-6 flex items-center gap-3 border-t border-primary-foreground/10 pt-6">
                       <Shield className="h-5 w-5 shrink-0 text-gold" />
                       <p className="text-sm leading-relaxed text-primary-foreground/70">
-                        Bank-grade security and CRA-compliant filing on every engagement.
+                         CPA-compliant filing on every time 
                       </p>
                     </div>
                   </div>
